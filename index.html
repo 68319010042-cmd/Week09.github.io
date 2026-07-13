@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าเว็บต้อนรับผู้ใช้งาน</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #71b7e6, #9b59b6);
+            color: white;
+            text-align: center;
+        }
+        .welcome-box {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px 50px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="welcome-box">
+        <h1 id="welcome-message">กำลังโหลด...</h1>
+    </div>
+
+    <script>
+        let userName = prompt("กรุณากรอกชื่อของคุณ:");
+
+        if (userName === null || userName.trim() === "") {
+            userName = "ผู้เยี่ยมชม";
+        }
+
+        document.getElementById("welcome-message").innerText = "ยินดีต้อนรับคุณ " + userName + " เข้าสู่เว็บไซต์ของเรา!";
+    </script>
+
+</body>
+</html>
